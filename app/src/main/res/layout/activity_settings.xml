@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Settings / সেটিংস"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Facebook Limit -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Facebook Limit (Minutes):"
+            android:textColor="@color/white" />
+        <EditText
+            android:id="@+id/etFbLimit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/purple_500"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Instagram Limit -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Instagram Limit (Minutes):"
+            android:textColor="@color/white" />
+        <EditText
+            android:id="@+id/etInstaLimit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/purple_500"
+            android:layout_marginBottom="12dp" />
+
+        <!-- TikTok Limit -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TikTok Limit (Minutes):"
+            android:textColor="@color/white" />
+        <EditText
+            android:id="@+id/etTiktokLimit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/purple_500"
+            android:layout_marginBottom="12dp" />
+
+        <!-- YouTube Limit -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="YouTube / Shorts Limit (Minutes):"
+            android:textColor="@color/white" />
+        <EditText
+            android:id="@+id/etYoutubeLimit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/purple_500"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="\nওয়ার্নিং এবং স্নুজ সেটিংস:"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Max Warnings Before Block (ব্লকের আগে কতবার):"
+            android:textColor="@color/white" />
+        <EditText
+            android:id="@+id/etMaxWarnings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/purple_500"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Snooze Time (Minutes - ডিসমিসের পর কতক্ষণ):"
+            android:textColor="@color/white" />
+        <EditText
+            android:id="@+id/etSnoozeTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/purple_500"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Custom Messages -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Custom Messages (কাস্টম মেসেজ):"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etMsgStage1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Stage 1 Message"
+            android:textColor="@color/white"
+            android:textColorHint="#999999"
+            android:backgroundTint="@color/purple_500" />
+            
+        <EditText
+            android:id="@+id/etMsgStage2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Stage 2 Message"
+            android:textColor="@color/white"
+            android:textColorHint="#999999"
+            android:backgroundTint="@color/purple_500" />
+            
+        <EditText
+            android:id="@+id/etMsgStage3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Stage 3 Message"
+            android:textColor="@color/white"
+            android:textColorHint="#999999"
+            android:backgroundTint="@color/purple_500" />
+            
+        <EditText
+            android:id="@+id/etMsgStage4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Stage 4 Message"
+            android:textColor="@color/white"
+            android:textColorHint="#999999"
+            android:backgroundTint="@color/purple_500"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Media Setup -->
+        <Button
+            android:id="@+id/btnUploadMedia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="কাস্টম জিফ (GIF) আপলোড করুন"
+            android:backgroundTint="@color/teal_700"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnUploadSound"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="কাস্টম সাউন্ড (Audio) আপলোড করুন"
+            android:backgroundTint="@color/teal_700"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Everything"
+            android:backgroundTint="@color/purple_500" />
+
+    </LinearLayout>
+</ScrollView>
